@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CollabClash</string>
+    <string name="default_notification_channel_id">collabclash_notifications</string>
+    <string name="default_notification_channel_name">CollabClash Notifications</string>
+
+    <!-- Authentication -->
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="username">Username</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="sign_in">Sign In</string>
+    <string name="sign_in_with_google">Sign in with Google</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="dont_have_account">Don\'t have an account?</string>
+    <string name="already_have_account">Already have an account?</string>
+
+    <!-- Profile Setup -->
+    <string name="step_count">Step %1$d of 6</string>
+    <string name="basic_information">Basic Information</string>
+    <string name="creator_type">Creator Type</string>
+    <string name="skills_expertise">Skills &amp; Expertise</string>
+    <string name="portfolio_upload">Portfolio Upload</string>
+    <string name="collaboration_preferences">Collaboration Preferences</string>
+    <string name="external_accounts">External Accounts</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="finish">Finish</string>
+    <string name="skip">Skip</string>
+
+    <!-- Discovery -->
+    <string name="swipes_remaining">%1$d swipes remaining today</string>
+    <string name="no_more_profiles">No more profiles to show</string>
+    <string name="its_a_match">It\'s a Match!</string>
+    <string name="start_chatting">Start chatting with %1$s</string>
+    <string name="keep_swiping">Keep Swiping</string>
+    <string name="send_message">Send Message</string>
+
+    <!-- Navigation -->
+    <string name="nav_discover">Discover</string>
+    <string name="nav_matches">Matches</string>
+    <string name="nav_messages">Messages</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Common -->
+    <string name="loading">Loading…</string>
+    <string name="error_occurred">An error occurred</string>
+    <string name="retry">Retry</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="report">Report</string>
+    <string name="block">Block</string>
+
+    <!-- Errors -->
+    <string name="error_invalid_email">Invalid email format</string>
+    <string name="error_password_too_short">Password must be at least 8 characters</string>
+    <string name="error_passwords_dont_match">Passwords don\'t match</string>
+    <string name="error_network">Network error. Please check your connection</string>
+</resources>
